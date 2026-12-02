@@ -1,0 +1,70 @@
+{
+  "id": 3669,
+  "name": "aws-aditya",
+  "description": "",
+  "provider": "aws",
+  "region": "us-east-1",
+  "version": 1,
+  "components": [
+    {
+      "id": "aws-region-1796204872423",
+      "data": {
+        "name": "region-eeemuk",
+        "type": "aws-region",
+        "config": {
+          "region": "us-east-1"
+        },
+        "parentId": null,
+        "isTainted": false,
+        "scalingMode": "none",
+        "nestingLevel": 0,
+        "isConfigValid": true,
+        "validationError": false,
+        "deploymentStatus": "success"
+      },
+      "type": "container",
+      "style": {
+        "width": 1200,
+        "height": 900
+      },
+      "position": {
+        "x": 172,
+        "y": 146.33333206176758
+      }
+    },
+    {
+      "id": "aws-vpc-1796205682041",
+      "data": {
+        "name": "vpc-be7kxd",
+        "type": "aws-vpc",
+        "scope": "region",
+        "config": {
+          "name": "aditya-b",
+          "vpcMode": "Create",
+          "cidrBlock": "10.0.0.0/16",
+          "instanceTenancy": "default",
+          "enableDnsSupport": true,
+          "enableDnsHostnames": true,
+          "createInternetGateway": true
+        },
+        "parentId": "aws-region-1796204872423",
+        "nestingLevel": 1,
+        "isConfigValid": true,
+        "validationError": false,
+        "deploymentStatus": "success",
+        "hasIncompleteConfig": false,
+        "configModifiedByUser": true
+      },
+      "type": "container",
+      "style": {
+        "width": 1000,
+        "height": 800
+      },
+      "position": {
+        "x": 268,
+        "y": 227.99999618530273
+      }
+    }
+  ],
+  "connections": []
+}
