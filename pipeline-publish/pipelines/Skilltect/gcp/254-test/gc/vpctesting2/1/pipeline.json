@@ -1,0 +1,89 @@
+{
+  "id": 4650,
+  "name": "vpctesting2",
+  "description": "",
+  "provider": "gcp",
+  "region": "us-central1",
+  "version": 1,
+  "components": [
+    {
+      "id": "gcp-vpc-1796639503339",
+      "data": {
+        "name": "gcp-vpc-fe1iim",
+        "type": "gcp-vpc",
+        "config": {
+          "vpcMode": "create",
+          "projectId": "concrete-craft-499613-a6",
+          "networkName": "kjhkuhkh",
+          "routingMode": "REGIONAL",
+          "subnetRegion": "us-central1",
+          "subnetCreationMode": "automatic",
+          "serviceConnectionPolicyName": "ygiugiuygiygi",
+          "privateServiceConnectionName": "",
+          "privateServiceConnectionRange": "",
+          "serviceConnectionPolicyServiceClass": [
+            "gcp-memorystore"
+          ]
+        },
+        "parentId": null,
+        "isTainted": false,
+        "scalingMode": "none",
+        "nestingLevel": 0,
+        "isConfigValid": true,
+        "deploymentStatus": "success",
+        "hasIncompleteConfig": false,
+        "configModifiedByUser": true
+      },
+      "type": "container",
+      "style": {
+        "width": 1000,
+        "height": 800
+      },
+      "position": {
+        "x": 78.99998474121094,
+        "y": 350.4461784362793
+      }
+    },
+    {
+      "id": "gcp-memorystore-valkey-1796639565414",
+      "data": {
+        "name": "GCP-MEMORYSTORE-VALKEY-jirmy6",
+        "type": "gcp-memorystore-valkey",
+        "config": {
+          "region": "us-central1",
+          "network": "kjhkuhkh",
+          "project": "concrete-craft-499613-a6",
+          "version": "VALKEY_7_2",
+          "projectId": "concrete-craft-499613-a6",
+          "encryption": "Google-managed",
+          "instanceId": "hvjhvjvj",
+          "shardCount": 1,
+          "replicaCount": 2,
+          "persistenceMode": "DISABLED",
+          "authorizationMode": "AUTH_DISABLED",
+          "deletionProtection": false,
+          "transitEncryptionMode": "TRANSIT_ENCRYPTION_DISABLED",
+          "automatedBackupEnabled": "DISABLED",
+          "maintenanceScheduleType": "Default"
+        },
+        "parentId": "gcp-vpc-1796639503339",
+        "isTainted": false,
+        "scalingMode": "none",
+        "nestingLevel": 1,
+        "componentType": "gcp-memorystore-valkey",
+        "isConfigValid": true,
+        "validationError": false,
+        "deploymentStatus": "failed",
+        "hasIncompleteConfig": false,
+        "configModifiedByUser": true
+      },
+      "type": "cloudComponent",
+      "style": {},
+      "position": {
+        "x": 351.7058455523323,
+        "y": 780.7231362286736
+      }
+    }
+  ],
+  "connections": []
+}
