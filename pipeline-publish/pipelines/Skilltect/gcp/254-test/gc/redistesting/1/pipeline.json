@@ -1,0 +1,112 @@
+{
+  "id": 4648,
+  "name": "redistesting",
+  "description": "",
+  "provider": "gcp",
+  "region": "us-central1",
+  "version": 1,
+  "components": [
+    {
+      "id": "container-region-1796636446816",
+      "data": {
+        "name": "region-5swkz4",
+        "type": "container-region",
+        "label": "us-central1",
+        "config": {
+          "region": "us-central1",
+          "projectId": "concrete-craft-499613-a6",
+          "regionName": "us-central1"
+        },
+        "parentId": null,
+        "isTainted": false,
+        "scalingMode": "none",
+        "nestingLevel": 0,
+        "isConfigValid": true
+      },
+      "type": "container",
+      "style": {
+        "width": 1000,
+        "height": 800
+      },
+      "position": {
+        "x": 379.9999771118164,
+        "y": 233.16926765441895
+      }
+    },
+    {
+      "id": "gcp-vpc-1796636465321",
+      "data": {
+        "name": "gcp-vpc-2qzgv6",
+        "type": "gcp-vpc",
+        "config": {
+          "vpcMode": "create",
+          "projectId": "concrete-craft-499613-a6",
+          "networkName": "uyfuyfuiyfgiy",
+          "routingMode": "REGIONAL",
+          "subnetRegion": "us-central1",
+          "subnetCreationMode": "automatic",
+          "serviceConnectionPolicyName": "uhkuhuhioho",
+          "privateServiceConnectionName": "",
+          "privateServiceConnectionRange": "",
+          "serviceConnectionPolicyServiceClass": [
+            "gcp-memorystore-redis"
+          ]
+        },
+        "parentId": "container-region-1796636446816",
+        "isTainted": false,
+        "scalingMode": "none",
+        "nestingLevel": 1,
+        "isConfigValid": true,
+        "deploymentStatus": "success",
+        "hasIncompleteConfig": false,
+        "configModifiedByUser": true
+      },
+      "type": "container",
+      "style": {
+        "width": 854,
+        "height": 633
+      },
+      "position": {
+        "x": 458.74787550559927,
+        "y": 343.84120420594536
+      }
+    },
+    {
+      "id": "gcp-memorystore-redis-cluster-1796636792363",
+      "data": {
+        "name": "GCP-MEMORYSTORE-REDIS-CLUSTER-eplqso",
+        "type": "gcp-memorystore-redis-cluster",
+        "config": {
+          "name": "hgkhgkjgk",
+          "region": "us-central1",
+          "network": "uyfuyfuiyfgiy",
+          "nodeType": "REDIS_HIGHMEM_MEDIUM",
+          "projectId": "concrete-craft-499613-a6",
+          "shardCount": 1,
+          "replicaCount": 1,
+          "authorizationMode": "AUTH_MODE_DISABLED",
+          "transitEncryptionMode": "TRANSIT_ENCRYPTION_MODE_DISABLED",
+          "deletionProtectionEnabled": false,
+          "zoneDistributionConfig.mode": "MULTI_ZONE"
+        },
+        "parentId": "gcp-vpc-1796636465321",
+        "isTainted": false,
+        "scalingMode": "none",
+        "nestingLevel": 2,
+        "componentType": "gcp-memorystore-redis-cluster",
+        "isConfigValid": true,
+        "validationError": false,
+        "deploymentStatus": "failed",
+        "hasIncompleteConfig": false,
+        "configModifiedByUser": true
+      },
+      "type": "cloudComponent",
+      "style": {},
+      "position": {
+        "x": 545.8200821883127,
+        "y": 634.9093548748357
+      }
+    }
+  ],
+  "connections": []
+}
