@@ -1,0 +1,64 @@
+{
+  "id": 4713,
+  "name": "gcp-creds-test",
+  "description": "",
+  "provider": "gcp",
+  "region": "us-central1",
+  "version": 2,
+  "components": [
+    {
+      "id": "gcp-vpc-1797408307226",
+      "data": {
+        "name": "gcp-vpc-d86aoz",
+        "type": "gcp-vpc",
+        "config": {
+          "vpcMode": "create",
+          "projectId": "concrete-craft-499613-a6",
+          "networkName": "testing-kartikey",
+          "routingMode": "REGIONAL",
+          "subnetCreationMode": "custom",
+          "enableUlaInternalIpv6": false
+        },
+        "parentId": null,
+        "isTainted": false,
+        "scalingMode": "none",
+        "nestingLevel": 0,
+        "isConfigValid": true,
+        "deploymentStatus": "destroyed",
+        "hasIncompleteConfig": false,
+        "configModifiedByUser": true
+      },
+      "type": "container",
+      "style": {
+        "width": 1000,
+        "height": 800
+      },
+      "position": {
+        "x": 65,
+        "y": 165
+      }
+    },
+    {
+      "id": "gcp-storage-1797412131182",
+      "data": {
+        "name": "GCP-STORAGE-3wht72",
+        "type": "gcp-storage",
+        "config": {
+          "projectId": "concrete-craft-499613-a6"
+        },
+        "parentId": null,
+        "nestingLevel": 0,
+        "componentType": "gcp-storage",
+        "isConfigValid": false,
+        "validationError": false
+      },
+      "type": "cloudComponent",
+      "style": {},
+      "position": {
+        "x": -167.13703099510602,
+        "y": 393.51549755301795
+      }
+    }
+  ],
+  "connections": []
+}
