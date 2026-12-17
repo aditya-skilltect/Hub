@@ -1,0 +1,69 @@
+{
+  "id": 4692,
+  "name": "sample-aws",
+  "description": "",
+  "provider": "aws",
+  "region": "us-east-1",
+  "version": 1,
+  "components": [
+    {
+      "id": "aws-region-1785987069558",
+      "data": {
+        "name": "region-afxt18",
+        "type": "aws-region",
+        "label": "ap-south-1",
+        "config": {
+          "region": "ap-south-1"
+        },
+        "parentId": null,
+        "nestingLevel": 0,
+        "isConfigValid": true,
+        "validationError": false,
+        "deploymentStatus": "destroyed"
+      },
+      "type": "container",
+      "style": {
+        "width": 1057,
+        "height": 900
+      },
+      "position": {
+        "x": 81,
+        "y": 113
+      }
+    },
+    {
+      "id": "aws-vpc-1785987084754",
+      "data": {
+        "name": "vpc-tug0qo",
+        "type": "aws-vpc",
+        "config": {
+          "name": "kartikey-testing",
+          "vpcMode": "Create",
+          "awsRegion": "ap-south-1",
+          "cidrBlock": "10.0.0.0/28",
+          "instanceTenancy": "default",
+          "enableDnsSupport": true,
+          "enableDnsHostnames": true,
+          "createInternetGateway": true
+        },
+        "parentId": "aws-region-1785987069558",
+        "nestingLevel": 1,
+        "isConfigValid": true,
+        "validationError": false,
+        "deploymentStatus": "destroyed",
+        "hasIncompleteConfig": false,
+        "configModifiedByUser": true
+      },
+      "type": "container",
+      "style": {
+        "width": 805,
+        "height": 800
+      },
+      "position": {
+        "x": 149.84357258614352,
+        "y": 202.6964550393408
+      }
+    }
+  ],
+  "connections": []
+}
